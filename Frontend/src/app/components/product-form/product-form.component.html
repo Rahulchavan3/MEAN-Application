@@ -1,0 +1,42 @@
+<div class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <div class="card shadow-sm border-0">
+        <div class="card-header bg-secondary text-white">
+          <h4 class="mb-0"><i class="bi bi-box-seam me-2"></i> Add New Product</h4>
+        </div>
+        <div class="card-body">
+          <form (ngSubmit)="submit()">
+            <!-- Product Name -->
+            <div class="mb-3">
+              <label class="form-label fw-bold">Product Name</label>
+              <input [(ngModel)]="name" name="name" class="form-control form-control-lg" placeholder="Enter product name" required />
+            </div>
+
+            <!-- Price -->
+            <div class="mb-3">
+              <label class="form-label fw-bold">Price</label>
+              <div class="input-group">
+                <span class="input-group-text">₹</span>
+                <input type="number" [(ngModel)]="price" name="price" class="form-control form-control-lg" placeholder="Enter price" required />
+              </div>
+            </div>
+
+            <!-- Description -->
+            <div class="mb-3">
+              <label class="form-label fw-bold">Description</label>
+              <textarea [(ngModel)]="desc" name="desc" class="form-control form-control-lg" placeholder="Enter product description" rows="4"></textarea>
+            </div>
+
+            <!-- Save Button -->
+            <div class="d-grid">
+              <button type="submit" class="btn btn-success btn-lg">
+                <i class="bi bi-check-circle me-1"></i> Save Product
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

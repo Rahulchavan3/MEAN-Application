@@ -1,0 +1,25 @@
+<div class="container py-4">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h3><i class="bi bi-box"></i> Products</h3>
+    <a routerLink="/products/new" class="btn btn-primary"><i class="bi bi-plus-lg"></i> Add Product</a>
+  </div>
+
+  <div *ngIf="list?.length === 0" class="alert alert-warning text-center">
+    No products available. Add one to get started!
+  </div>
+
+  <div class="row">
+    <div *ngFor="let p of list" class="col-md-4 mb-3">
+      <div class="card shadow-sm h-100">
+        <div class="card-body">
+          <h5>{{ p.name }}</h5>
+          <p class="text-muted">{{ p.description }}</p>
+          <h6 class="text-primary fw-bold">₹{{ p.price }}</h6>
+          <button class="btn btn-sm btn-danger mt-2" (click)="del(p._id)">
+            <i class="bi bi-trash"></i> Delete
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

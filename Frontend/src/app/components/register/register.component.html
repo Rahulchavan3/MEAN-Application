@@ -1,0 +1,13 @@
+<div class="container py-4">
+  <div class="card shadow-sm mx-auto" style="max-width: 400px;">
+    <div class="card-body">
+      <h4 class="text-center mb-3"><i class="bi bi-person-plus"></i> Register</h4>
+
+      <form (ngSubmit)="submit()">
+        <input [(ngModel)]="username" name="username" class="form-control mb-3" placeholder="Username" required />
+        <input [(ngModel)]="password" name="password" type="password" class="form-control mb-3" placeholder="Password" required />
+        <button class="btn btn-success w-100">Register</button>
+      </form>
+    </div>
+  </div>
+</div>
